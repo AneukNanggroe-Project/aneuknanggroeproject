@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panduan Instalasi TWRP, Custom ROM &amp; Verifikasi MD5 | Aneuk Nanggroe Project</title>
+  <meta name="description" content="Panduan lengkap cara install TWRP Recovery, clean flash Custom ROM (SKYMOD, Rentjong OS, CyanogenMod), instalasi patch, dan verifikasi checksum MD5 untuk Evercoss A75A dan A7E.">
+  <meta name="keywords" content="Cara install TWRP Evercoss A7E, Cara flash SKYMOD, Cara flash Rentjong OS, Clean flash TWRP, Verifikasi MD5, Aneuk Nanggroe Project">
+  <meta name="author" content="Ario Wisata">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aneuknanggroe-project.github.io/aneuknanggroeproject/guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Aneuk Nanggroe Project">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:title" content="Panduan Instalasi TWRP &amp; Custom ROM | Aneuk Nanggroe Project">
+  <meta property="og:description" content="Langkah instalasi TWRP Recovery, clean flash Custom ROM, paket patch, dan verifikasi MD5 untuk Evercoss A75A dan Evercoss A7E.">
+  <meta property="og:url" content="https://aneuknanggroe-project.github.io/aneuknanggroeproject/guide.html">
+  <meta property="og:image" content="https://aneuknanggroe-project.github.io/aneuknanggroeproject/img/aneuknanggroeproject.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="img/aneuknanggroeproject.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Aneuk Nanggroe Project", "item": "https://aneuknanggroe-project.github.io/aneuknanggroeproject/" },
+      { "@type": "ListItem", "position": 2, "name": "Panduan Instalasi", "item": "https://aneuknanggroe-project.github.io/aneuknanggroeproject/guide.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" aria-label="Aneuk Nanggroe Project">
+        <img src="img/aneuknanggroeproject.png" alt="Aneuk Nanggroe Project" width="34" height="34">
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Beranda</a></li>
+          <li class="nav-item"><a href="devices/index.html" class="nav-link">Perangkat</a></li>
+          <li class="nav-item"><a href="recovery/index.html" class="nav-link">Recovery</a></li>
+          <li class="nav-item"><a href="guide.html" class="nav-link active">Panduan</a></li>
+        </ul>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Ganti tema"></button>
+    </div>
+  </header>
+
+  <main class="ambient-stage">
+    <section class="device-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Aneuk Nanggroe Project</a> / <span>Panduan</span></div>
+        <h1>Panduan Instalasi</h1>
+        <p>Prosedur standar pemasangan custom recovery, Full ROM, paket patch, dan verifikasi MD5 checksum.</p>
+      </div>
+    </section>
+
+    <div class="container" style="padding-bottom: 56px;">
+      <section class="stage-panel crimson-rim">
+        <div class="editorial-split">
+          <div class="editorial-lead">
+            <div class="meta-line">CUSTOM RECOVERY</div>
+            <h2>Instalasi TWRP Recovery</h2>
+            <p>Langkah pemasangan image <code>.img</code> custom recovery sebelum melakukan flashing ROM.</p>
+          </div>
+
+          <div class="manifesto-list">
+            <div class="manifesto-item">
+              <span class="manifesto-num">01</span>
+              <div class="manifesto-body">
+                <h3>Siapkan Berkas Recovery</h3>
+                <p>Unduh berkas image recovery sesuai perangkat (misalnya <code>twrp_284_a7e_final.img</code> untuk Evercoss A7E) dan pastikan MD5 checksum cocok.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">02</span>
+              <div class="manifesto-body">
+                <h3>Metode via Komputer (SP Flash Tool)</h3>
+                <p>Buka SP Flash Tool, muat berkas scatter perangkat, centang hanya partisi <code>RECOVERY</code>, arahkan ke berkas <code>.img</code> TWRP, klik <strong>Download</strong>, lalu hubungkan ponsel dalam kondisi mati.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">03</span>
+              <div class="manifesto-body">
+                <h3>Metode Langsung di Ponsel (Root / TWRP)</h3>
+                <p>Jika perangkat sudah memiliki akses root, pasang <code>.img</code> ke partisi <code>recovery</code> menggunakan aplikasi Rashr, Flashify, atau menu <strong>Install Image</strong> pada TWRP yang sudah ada.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">04</span>
+              <div class="manifesto-body">
+                <h3>Masuk ke Mode Recovery</h3>
+                <p>Matikan perangkat lalu tahan tombol <strong>Volume Atas + Power</strong> secara bersamaan hingga masuk ke antarmuka TWRP.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stage-panel">
+        <div class="editorial-split">
+          <div class="editorial-lead">
+            <div class="meta-line">FULL ROM</div>
+            <h2>Clean Flash via TWRP</h2>
+            <p>Berlaku untuk seluruh paket Full ROM pada Evercoss A75A dan Evercoss A7E.</p>
+          </div>
+
+          <div class="manifesto-list">
+            <div class="manifesto-item">
+              <span class="manifesto-num">01</span>
+              <div class="manifesto-body">
+                <h3>Persiapan</h3>
+                <p>Pastikan TWRP sudah terpasang, daya baterai minimal 50%, dan berkas ZIP ROM tersimpan di penyimpanan internal atau MicroSD.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">02</span>
+              <div class="manifesto-body">
+                <h3>Wipe Partisi</h3>
+                <p>Masuk ke TWRP, pilih <strong>Wipe → Advanced Wipe</strong>, centang <code>Dalvik/ART Cache</code>, <code>System</code>, <code>Cache</code>, dan <code>Data</code>. Jangan centang Internal Storage atau MicroSD.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">03</span>
+              <div class="manifesto-body">
+                <h3>Pasang ROM</h3>
+                <p>Pilih <strong>Install</strong>, tentukan berkas ZIP ROM, lalu geser untuk memulai proses pemasangan.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">04</span>
+              <div class="manifesto-body">
+                <h3>Reboot</h3>
+                <p>Setelah selesai, pilih <strong>Wipe Cache/Dalvik</strong> lalu <strong>Reboot System</strong>. Boot pertama membutuhkan waktu beberapa menit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stage-panel crimson-rim">
+        <div class="editorial-split">
+          <div class="editorial-lead">
+            <div class="meta-line">UPDATE PATCH</div>
+            <h2>Instalasi Paket Patch</h2>
+            <p>Khusus pembaruan SKYMOD <code>v2.0</code>, <code>v3.0</code>, dan <code>v5.1.2</code>.</p>
+          </div>
+
+          <div class="manifesto-list">
+            <div class="manifesto-item">
+              <span class="manifesto-num">01</span>
+              <div class="manifesto-body">
+                <h3>Versi Dasar Terpasang</h3>
+                <p>Pastikan Full ROM dasarnya (<code>v1.0</code> atau <code>v5.0.1</code>) sudah terpasang dan berjalan normal terlebih dahulu.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">02</span>
+              <div class="manifesto-body">
+                <h3>Flash Tanpa Wipe Data</h3>
+                <p>Masuk ke TWRP, pilih <strong>Install</strong>, pasang berkas patch ZIP, lalu lakukan <strong>Wipe Cache/Dalvik</strong> dan reboot.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stage-panel">
+        <div class="editorial-split">
+          <div class="editorial-lead">
+            <div class="meta-line">INTEGRITAS</div>
+            <h2>Verifikasi MD5</h2>
+            <p>Cocokkan hash MD5 berkas yang diunduh dengan nilai pada tabel rilis sebelum flashing.</p>
+          </div>
+
+          <div class="manifesto-list">
+            <div class="manifesto-item">
+              <span class="manifesto-num">LNX</span>
+              <div class="manifesto-body">
+                <h3>Linux / macOS</h3>
+                <p>Jalankan <code>md5sum nama_berkas.zip</code> melalui terminal.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">WIN</span>
+              <div class="manifesto-body">
+                <h3>Windows</h3>
+                <p>Jalankan <code>certutil -hashfile nama_berkas.zip MD5</code> pada Command Prompt atau PowerShell.</p>
+              </div>
+            </div>
+            <div class="manifesto-item">
+              <span class="manifesto-num">DEV</span>
+              <div class="manifesto-body">
+                <h3>Android</h3>
+                <p>Periksa melalui menu <em>Properties / Checksum</em> pada MiXplorer atau ZArchiver.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="img/aneuknanggroeproject.png" alt="Aneuk Nanggroe Project" width="28" height="28">
+          <div>
+            <div class="footer-title">Aneuk Nanggroe Project</div>
+            <div class="footer-sub">Dikelola oleh Ario Wisata · Aceh, Indonesia</div>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Navigasi footer">
+          <a href="index.html">Beranda</a>
+          <a href="devices/index.html">Perangkat</a>
+          <a href="recovery/index.html">Recovery</a>
+          <a href="guide.html">Panduan</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2017–2026 Aneuk Nanggroe Project</span>
+        <span>Arsip sistem &amp; eksperimen Android independen</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
